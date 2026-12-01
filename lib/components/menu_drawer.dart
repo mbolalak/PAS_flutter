@@ -35,7 +35,7 @@ class MenuDrawer extends StatelessWidget {
           // Menu 0: Home / Kasir
           Obx(() => ListTile(
                 leading: const Icon(Icons.point_of_sale, color: Colors.white),
-                title: const Text("Home Kasir", style: TextStyle(color: Colors.white)),
+                title: const Text("Home ", style: TextStyle(color: Colors.white)),
                 selected: drawerCtr.selectedIndex.value == 0,
                 selectedTileColor: const Color(0xFF2A475E),
                 onTap: () {
@@ -47,7 +47,7 @@ class MenuDrawer extends StatelessWidget {
           // Menu 1: Daftar Tim (Feat API)
           Obx(() => ListTile(
                 leading: const Icon(Icons.sports_soccer, color: Colors.white),
-                title: const Text("Daftar Tim", style: TextStyle(color: Colors.white)),
+                title: const Text("Feat", style: TextStyle(color: Colors.white)),
                 selected: drawerCtr.selectedIndex.value == 1,
                 selectedTileColor: const Color(0xFF2A475E),
                 onTap: () {

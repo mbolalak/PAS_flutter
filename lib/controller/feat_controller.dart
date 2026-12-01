@@ -1,9 +1,6 @@
-import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:http/http.dart' as http;
-import 'dart:convert';
-
-import '../models/team_model.dart';
+import 'package:pas_flutter/models/team_model.dart';
 
 class FeatController extends GetxController {
   var isLoading = false.obs;
@@ -12,10 +9,11 @@ class FeatController extends GetxController {
   @override
   void onInit() {
     super.onInit();
-    fetchProduk();
+    getTeams();
   }
 
-  Future<void> fetchProduk() async {
+  // Method hit API 
+  void getTeams() async {
     try {
       isLoading.value = true;
       final url = Uri.parse(
@@ -25,15 +23,14 @@ class FeatController extends GetxController {
       final response = await http.get(url);
 
       if (response.statusCode == 200) {
-        final decoded = json.decode(response.body);
-        final model = PremierLeagueModel.fromJson(decoded);
-        listProduk.assignAll(model.teams);
+       //parsing bawaan quicktype
+        final model = premierLeagueModelFromJson(response.body);
+        listProduk.value = model.teams;
       } else {
-        Get.snackbar("Gagal", "Gagal memuat data dari server");
+        Get.snackbar("error", "Gagal menghubungi server");
       }
     } catch (e) {
-      Get.snackbar("Gagal", e.toString());
-      debugPrint("Error: $e");
+      Get.snackbar("gagal", e.toString());
     } finally {
       isLoading.value = false;
     }

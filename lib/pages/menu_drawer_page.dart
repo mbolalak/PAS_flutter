@@ -18,9 +18,9 @@ class MenuDrawerPage extends StatelessWidget {
   ];
 
   final List<String> titles = [
-    'Sistem Kasir & MTK',
-    'Daftar Tim',
-    'Profil Siswa',
+    'Home',
+    'Feat',
+    'Profil ',
   ];
 
   @override

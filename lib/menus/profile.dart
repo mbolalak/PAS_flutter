@@ -109,7 +109,7 @@ class ProfilePage extends StatelessWidget {
                 const Padding(
                   padding: EdgeInsets.symmetric(horizontal: 24.0),
                   child: Text(
-                    'Kelas X PPLG 3 absen 11',
+                    'Kelas 11 PPLG 3 absen 11',
                     textAlign: TextAlign.center,
                     style: TextStyle(color: Colors.white70, fontSize: 13),
                   ),
