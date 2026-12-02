@@ -24,35 +24,35 @@
             namaProduk: "Nasi Goreng Spesial",
             harga: 25000,
             description: "Nasi goreng bumbu rempah dengan telur mata sapi, ayam suwir, dan kerupuk.",
-            imageUrl: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/header.jpg", // atau path asset lokal
+            imageUrl: "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=300", // atau path asset lokal
           ),
           ProdukModel(
             id: 2,
             namaProduk: "Ayam Bakar Madu",
             harga: 30000,
             description: "Ayam bakar olesan madu murni lengkap dengan sambal terasi dan lalapan.",
-            imageUrl: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/header.jpg",
+            imageUrl: "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?w=300",
           ),
           ProdukModel(
             id: 3,
             namaProduk: "Sate Ayam Madura",
             harga: 28000,
             description: "10 tusuk sate ayam daging pilihan dengan siraman bumbu kacang kental.",
-            imageUrl: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/header.jpg",
+            imageUrl: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=300",
           ),
           ProdukModel(
             id: 4,
             namaProduk: "Mie Ayam Bakso",
             harga: 20000,
             description: "Mie kenyal dengan topping ayam kecap, sawi hijau, dan 2 butir bakso sapi.",
-            imageUrl: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/header.jpg",
+            imageUrl: "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=300",
           ),
           ProdukModel(
             id: 5,
             namaProduk: "Es Teh Manis Jumbo",
             harga: 8000,
             description: "Minuman teh melati segar dengan gula asli dan es batu kristal.",
-            imageUrl: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/header.jpg",
+            imageUrl: "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=300",
           ),
         ]);
       }

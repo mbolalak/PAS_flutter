@@ -7,7 +7,7 @@ String loginmodelToJson(Loginmodel data) => json.encode(data.toJson());
 class Loginmodel {
   final bool status;
   final String message;
-  final String? token; // Tanda '?' agar aman jika null
+  final String? token; 
 
   Loginmodel({
     required this.status,

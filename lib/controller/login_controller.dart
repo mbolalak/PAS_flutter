@@ -30,8 +30,7 @@ class LoginController extends GetxController {
     
       final url = Uri.parse("https://mediadwi.com/api/latihan/login");
 
-      final response = await http.post(
-        url,
+      final response = await http.post(url,
         body: {
           "username": username,
           "password": password,

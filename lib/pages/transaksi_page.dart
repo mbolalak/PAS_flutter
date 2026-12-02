@@ -91,19 +91,60 @@ class TransaksiPage extends StatelessWidget {
                   padding: const EdgeInsets.all(16),
                   child: Column(
                     children: [
-                      _infoRow(
-                        "Subtotal",
-                        "Rp ${controller.subtotal.value.toStringAsFixed(0)}",
+                      Padding(
+                        padding: const EdgeInsets.symmetric(vertical: 4),
+                        child: Row(
+                          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                          children: [
+                            const Text(
+                              "Subtotal",
+                              style: TextStyle(fontSize: 14),
+                            ),
+                            Text(
+                              "Rp ${controller.subtotal.value.toStringAsFixed(0)}",
+                              style: const TextStyle(fontSize: 14),
+                            ),
+                          ],
+                        ),
                       ),
-                      _infoRow(
-                        "PPN (5%)",
-                        "Rp ${controller.ppn.value.toStringAsFixed(0)}",
+                      Padding(
+                        padding: const EdgeInsets.symmetric(vertical: 4),
+                        child: Row(
+                          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                          children: [
+                            const Text(
+                              "PPN (5%)",
+                              style: TextStyle(fontSize: 14),
+                            ),
+                            Text(
+                              "Rp ${controller.ppn.value.toStringAsFixed(0)}",
+                              style: const TextStyle(fontSize: 14),
+                            ),
+                          ],
+                        ),
                       ),
                       const Divider(),
-                      _infoRow(
-                        "Total Bayar",
-                        "Rp ${controller.totalBayar.value.toStringAsFixed(0)}",
-                        isBold: true,
+                      Padding(
+                        padding: const EdgeInsets.symmetric(vertical: 4),
+                        child: Row(
+                          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                          children: [
+                            const Text(
+                              "Total Bayar",
+                              style: TextStyle(
+                                fontWeight: FontWeight.bold,
+                                fontSize: 16,
+                              ),
+                            ),
+                            Text(
+                              "Rp ${controller.totalBayar.value.toStringAsFixed(0)}",
+                              style: const TextStyle(
+                                fontWeight: FontWeight.bold,
+                                fontSize: 16,
+                              ),
+                            ),
+                          ],
+                        ),
                       ),
                     ],
                   ),
@@ -112,31 +153,6 @@ class TransaksiPage extends StatelessWidget {
             }),
           ],
         ),
-      ),
-    );
-  }
-
-  Widget _infoRow(String label, String value, {bool isBold = false}) {
-    return Padding(
-      padding: const EdgeInsets.symmetric(vertical: 4),
-      child: Row(
-        mainAxisAlignment: MainAxisAlignment.spaceBetween,
-        children: [
-          Text(
-            label,
-            style: TextStyle(
-              fontWeight: isBold ? FontWeight.bold : FontWeight.normal,
-              fontSize: isBold ? 16 : 14,
-            ),
-          ),
-          Text(
-            value,
-            style: TextStyle(
-              fontWeight: isBold ? FontWeight.bold : FontWeight.normal,
-              fontSize: isBold ? 16 : 14,
-            ),
-          ),
-        ],
       ),
     );
   }
